@@ -1,7 +1,8 @@
 # Model Training -- Banknote Authentication
 
 **Author:** Mohamed Sherif Rashad  
-**Module:** Model Training  
+**Module:** Model Training
+**Project:** Banknote Authentication Using Machine Learning
 **Algorithm:** Logistic Regression
 
 ## 1. Overview
